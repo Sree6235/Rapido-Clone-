@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapido Ad Section</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.rapido-ad {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.ad-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.text-section {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+}
+
+.text-section p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.book-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #1c1c1c;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #333;
+}
+
+.image1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.image1 img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+  </style>
+</head>
+<body>
+  <section class="rapido-ad">
+    <div class="ad-content">
+      <div class="text-section">
+        <h2>Get Quick Rides,<br>Low Fares</h2>
+        <p>In Rapido we ensure our customers<br>get rides quickly at the most<br>affordable prices.</p>
+        <a href="#" class="book-btn">Book a ride →</a>
+      </div>
+      <div class="image1">
+        <img src="./ride1.webp" alt="Auto Ride">
+        
+      </div>
+    </div>
+  </section>
+</body>
+</html>
